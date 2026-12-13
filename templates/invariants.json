@@ -1,0 +1,1 @@
+{"min_rows":{"users":1},"sql":{"no_orphan_example":"SELECT COUNT(*) = 0 FROM orders WHERE user_id NOT IN (SELECT id FROM users)"}}

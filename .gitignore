@@ -1,0 +1,8 @@
+# Never commit a real database or dump.
+*.db
+*.sqlite
+*.dump
+*.sql.gz
+private/
+__pycache__/
+.DS_Store
