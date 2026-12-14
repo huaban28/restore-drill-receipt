@@ -67,3 +67,8 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 By Petalworks. Not affiliated with Supabase or Neon.
+
+
+## Waitlist
+
+Want launch/update news? [Join the waitlist](https://petalworks.pages.dev/waitlist/?product=other&source=github-restore-drill-receipt) — one welcome email, then only real news. No spam, unsubscribe anytime.
